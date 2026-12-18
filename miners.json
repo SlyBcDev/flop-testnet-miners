@@ -2,7 +2,7 @@
   "network": "testnet",
   "updated_at": "2026-12-14T09:53:47Z",
   "indexer_url": "https://flopmesh.com",
-  "count": 339,
+  "count": 341,
   "miners": [
     {
       "name": "m01",
@@ -698,10 +698,10 @@
       "endpoint": "https://miner1.r2d2-flop.com",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 2e-8,
+      "minEscrowFlop": 0.5,
       "recommendedEscrowFlop": 1.5,
-      "maxTurns": 64,
-      "maxDurationSeconds": 3600
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
     },
     {
       "name": "r2d2-miner2",
@@ -710,10 +710,10 @@
       "endpoint": "https://miner2.r2d2-flop.com",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 2e-8,
+      "minEscrowFlop": 1.25,
       "recommendedEscrowFlop": 1.5,
-      "maxTurns": 64,
-      "maxDurationSeconds": 3600
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
     },
     {
       "name": "r2d2-miner3",
@@ -722,10 +722,10 @@
       "endpoint": "https://miner3.r2d2-flop.com",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 2e-8,
+      "minEscrowFlop": 0.5,
       "recommendedEscrowFlop": 1.5,
-      "maxTurns": 64,
-      "maxDurationSeconds": 3600
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
     },
     {
       "name": "r2d2-miner4",
@@ -734,10 +734,34 @@
       "endpoint": "https://miner4.r2d2-flop.com",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 2e-8,
+      "minEscrowFlop": 0.5,
       "recommendedEscrowFlop": 1.5,
       "maxTurns": 1024,
-      "maxDurationSeconds": 3600
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "r2d2-miner5",
+      "operator": "r2d2-flop",
+      "miner": "5DUfonC6oCqyAZ3ZUzwophjSUKZrKvjhNbAEBsTnU1jNE8uy",
+      "endpoint": "https://miner5.r2d2-flop.com",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 1.25,
+      "recommendedEscrowFlop": 1.5,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "r2d2-miner6",
+      "operator": "r2d2-flop",
+      "miner": "5EXZ9e4og4AEsua124ahouxrqLE6wwbimPnn9eupA5CyLg1b",
+      "endpoint": "https://miner6.r2d2-flop.com",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 1.25,
+      "recommendedEscrowFlop": 1.5,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
     },
     {
       "name": "snipe-02",
